@@ -1,7 +1,7 @@
 {
  "spider": "https://gitee.com/zengjing0620/tvbox/raw/ys/xs.jar",
  "wallpaper": "https://api.likepoems.com/img/bing",
- "warningText": "56个源（含31个少儿源）",
+ "warningText": "28个源",
  "sites": [
   {
    "key": "豆瓣推荐",
@@ -252,325 +252,31 @@
    "changeable": 1
   },
   {
-   "key": "ertong_tencent",
-   "name": "🎈少儿频道┃腾讯",
-   "type": 3,
-   "api": "http://yydf.540734621.xyz/yydf/yydf/bd/yydf/drpy2.min.js",
-   "ext": "http://yydf.540734621.xyz/yydf/yydf/bd/yydf/腾讯.js"
-  },
-  {
-   "key": "ertong_mango",
-   "name": "🎈少儿频道┃芒果",
-   "type": 3,
-   "api": "http://yydf.540734621.xyz/yydf/yydf/bd/yydf/drpy2.min.js",
-   "ext": "http://yydf.540734621.xyz/yydf/yydf/bd/yydf/忙果.js"
-  },
-  {
-   "key": "ertong_qiyi",
-   "name": "🎈少儿频道┃爱奇艺",
-   "type": 3,
-   "api": "http://yydf.540734621.xyz/yydf/yydf/bd/yydf/drpy2.min.js",
-   "ext": "http://yydf.540734621.xyz/yydf/yydf/bd/yydf/异兽.js"
-  },
-  {
-   "key": "ertong_youku",
-   "name": "🎈少儿频道┃优酷",
-   "type": 3,
-   "api": "http://yydf.540734621.xyz/yydf/yydf/bd/yydf/drpy2.min.js",
-   "ext": "http://yydf.540734621.xyz/yydf/yydf/bd/yydf/优酷.js"
-  },
-  {
-   "key": "ertong_cctv",
-   "name": "🎈CCTV动画",
-   "type": 3,
-   "api": "py_cctv",
-   "jar": "https://mirror.ghproxy.com/https://raw.githubusercontent.com/fish2018/tvbox/master/jar/儿童大全.jar",
-   "searchable": 0,
-   "quickSearch": 0,
-   "filterable": 1,
-   "ext": "http://yydf.540734621.xyz/yydf/yydf/bd/yydf/py_cctvdh.py"
-  },
-  {
-   "key": "ertong_txbe1",
-   "name": "🎈兔小贝①",
-   "type": 3,
-   "jar": "http://yydf.540734621.xyz/yydf/yydf/bd/yydf/xyq.jar",
-   "api": "csp_XYQHiker",
+   "key": "ertong_jisu",
+   "name": "极速┃少儿动画",
+   "type": 1,
+   "api": "https://jszyapi.com/api.php/provide/vod/",
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 1,
-   "ext": "http://yydf.540734621.xyz/yydf/yydf/bd/yydf/兔小贝.json"
+   "filterable": 1
   },
   {
-   "key": "ertong_txbe2",
-   "name": "🎈兔小贝②",
-   "type": 3,
-   "jar": "http://yydf.540734621.xyz/yydf/yydf/bd/yydf/xyq.jar",
-   "api": "csp_XYQHiker",
+   "key": "ertong_baofeng",
+   "name": "暴风┃少儿动漫",
+   "type": 1,
+   "api": "https://bfzyapi.com/api.php/provide/vod/",
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 1,
-   "ext": "http://yydf.540734621.xyz/yydf/yydf/bd/yydf/兔小贝2.json"
+   "filterable": 1
   },
   {
-   "key": "ertong_tongqu",
-   "name": "🎈童趣",
-   "type": 3,
-   "api": "http://yydf.540734621.xyz/yydf/yydf/bd/yydf/drpy2.min.js",
-   "ext": "http://yydf.540734621.xyz/yydf/yydf/bd/yydf/童趣.js"
-  },
-  {
-   "key": "ertong_youer",
-   "name": "🎈幼儿启蒙",
-   "type": 3,
-   "api": "csp_Bili",
-   "jar": "https://mirror.ghproxy.com/https://raw.githubusercontent.com/fish2018/tvbox/master/jar/儿童大全.jar",
+   "key": "ertong_liangzi",
+   "name": "量子┃国产动漫",
+   "type": 1,
+   "api": "https://cj.lziapi.com/api.php/provide/vod/at/json/",
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 1,
-   "ext": "http://yydf.540734621.xyz/yydf/yydf/bd/yydf/幼儿启蒙.json"
-  },
-  {
-   "key": "ertong_yizhi",
-   "name": "🎈益智动画",
-   "type": 3,
-   "api": "csp_Bili",
-   "jar": "https://mirror.ghproxy.com/https://raw.githubusercontent.com/fish2018/tvbox/master/jar/儿童大全.jar",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 0,
-   "ext": "http://yydf.540734621.xyz/yydf/yydf/bd/yydf/益智动画.json"
-  },
-  {
-   "key": "ertong_jiaoyu",
-   "name": "🎈少儿教育",
-   "type": 3,
-   "api": "csp_Bili",
-   "jar": "https://mirror.ghproxy.com/https://raw.githubusercontent.com/fish2018/tvbox/master/jar/儿童大全.jar",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": "http://yydf.540734621.xyz/yydf/yydf/bd/yydf/少儿教育.json"
-  },
-  {
-   "key": "ertong_leyuan",
-   "name": "🎈幼儿乐园",
-   "type": 3,
-   "api": "csp_Bili",
-   "jar": "https://mirror.ghproxy.com/https://raw.githubusercontent.com/fish2018/tvbox/master/jar/儿童大全.jar",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": "http://yydf.540734621.xyz/yydf/yydf/bd/yydf/幼儿乐园.json"
-  },
-  {
-   "key": "ertong_ertong",
-   "name": "🎈儿童乐园",
-   "type": 3,
-   "api": "csp_Bili",
-   "jar": "https://mirror.ghproxy.com/https://raw.githubusercontent.com/fish2018/tvbox/master/jar/儿童大全.jar",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": "http://yydf.540734621.xyz/yydf/yydf/bd/yydf/儿童乐园.json"
-  },
-  {
-   "key": "ertong_xuexi",
-   "name": "🎈学习园地",
-   "type": 3,
-   "api": "csp_Bili",
-   "jar": "https://mirror.ghproxy.com/https://raw.githubusercontent.com/fish2018/tvbox/master/jar/儿童大全.jar",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": "http://yydf.540734621.xyz/yydf/yydf/bd/yydf/学习园地.json"
-  },
-  {
-   "key": "ertong_youjie",
-   "name": "🎈幼小衔接",
-   "type": 3,
-   "api": "csp_Bili",
-   "jar": "https://mirror.ghproxy.com/https://raw.githubusercontent.com/fish2018/tvbox/master/jar/儿童大全.jar",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": "http://yydf.540734621.xyz/yydf/yydf/bd/yydf/幼小衔接.json"
-  },
-  {
-   "key": "ertong_xtdbk",
-   "name": "🎈小灯塔百科",
-   "type": 3,
-   "api": "csp_Bili",
-   "jar": "https://mirror.ghproxy.com/https://raw.githubusercontent.com/fish2018/tvbox/master/jar/儿童大全.jar",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": "http://yydf.540734621.xyz/yydf/yydf/bd/yydf/小灯塔百科.json"
-  },
-  {
-   "key": "ertong_xtdkx",
-   "name": "🎈小灯塔科学",
-   "type": 3,
-   "api": "csp_Bili",
-   "jar": "https://mirror.ghproxy.com/https://raw.githubusercontent.com/fish2018/tvbox/master/jar/儿童大全.jar",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": "http://yydf.540734621.xyz/yydf/yydf/bd/yydf/小灯塔科学.json"
-  },
-  {
-   "key": "ertong_xtddl",
-   "name": "🎈小灯塔地理",
-   "type": 3,
-   "api": "csp_Bili",
-   "jar": "https://mirror.ghproxy.com/https://raw.githubusercontent.com/fish2018/tvbox/master/jar/儿童大全.jar",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": "http://yydf.540734621.xyz/yydf/yydf/bd/yydf/小灯塔地理.json"
-  },
-  {
-   "key": "ertong_xtdgx",
-   "name": "🎈小灯塔国学",
-   "type": 3,
-   "api": "csp_Bili",
-   "jar": "https://mirror.ghproxy.com/https://raw.githubusercontent.com/fish2018/tvbox/master/jar/儿童大全.jar",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": "http://yydf.540734621.xyz/yydf/yydf/bd/yydf/小灯塔国学.json"
-  },
-  {
-   "key": "ertong_xtdrw",
-   "name": "🎈小灯塔人文",
-   "type": 3,
-   "api": "csp_Bili",
-   "jar": "https://mirror.ghproxy.com/https://raw.githubusercontent.com/fish2018/tvbox/master/jar/儿童大全.jar",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": "http://yydf.540734621.xyz/yydf/yydf/bd/yydf/小灯塔人文.json"
-  },
-  {
-   "key": "ertong_pinyin",
-   "name": "🎈儿童拼音",
-   "type": 3,
-   "api": "csp_Bili",
-   "jar": "https://mirror.ghproxy.com/https://raw.githubusercontent.com/fish2018/tvbox/master/jar/儿童大全.jar",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": "http://yydf.540734621.xyz/yydf/yydf/bd/yydf/儿童拼音.json"
-  },
-  {
-   "key": "ertong_shizi",
-   "name": "🎈儿童识字",
-   "type": 3,
-   "api": "csp_Bili",
-   "jar": "https://mirror.ghproxy.com/https://raw.githubusercontent.com/fish2018/tvbox/master/jar/儿童大全.jar",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": "http://yydf.540734621.xyz/yydf/yydf/bd/yydf/儿童识字.json"
-  },
-  {
-   "key": "ertong_yingyu",
-   "name": "🎈儿童英语",
-   "type": 3,
-   "api": "csp_Bili",
-   "jar": "https://mirror.ghproxy.com/https://raw.githubusercontent.com/fish2018/tvbox/master/jar/儿童大全.jar",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": "http://yydf.540734621.xyz/yydf/yydf/bd/yydf/儿童英语.json"
-  },
-  {
-   "key": "ertong_siwei",
-   "name": "🎈儿童思维",
-   "type": 3,
-   "api": "csp_Bili",
-   "jar": "https://mirror.ghproxy.com/https://raw.githubusercontent.com/fish2018/tvbox/master/jar/儿童大全.jar",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": "http://yydf.540734621.xyz/yydf/yydf/bd/yydf/儿童思维.json"
-  },
-  {
-   "key": "ertong_koucai",
-   "name": "🎈儿童口才",
-   "type": 3,
-   "api": "csp_Bili",
-   "jar": "https://mirror.ghproxy.com/https://raw.githubusercontent.com/fish2018/tvbox/master/jar/儿童大全.jar",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": "http://yydf.540734621.xyz/yydf/yydf/bd/yydf/儿童口才.json"
-  },
-  {
-   "key": "ertong_biancheng",
-   "name": "🎈儿童编程",
-   "type": 3,
-   "api": "csp_Bili",
-   "jar": "https://mirror.ghproxy.com/https://raw.githubusercontent.com/fish2018/tvbox/master/jar/儿童大全.jar",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": "http://yydf.540734621.xyz/yydf/yydf/bd/yydf/儿童编程.json"
-  },
-  {
-   "key": "ertong_xingqu",
-   "name": "🎈兴趣培养",
-   "type": 3,
-   "api": "csp_Bili",
-   "jar": "https://mirror.ghproxy.com/https://raw.githubusercontent.com/fish2018/tvbox/master/jar/儿童大全.jar",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": "http://yydf.540734621.xyz/yydf/yydf/bd/yydf/兴趣培养.json"
-  },
-  {
-   "key": "ertong_xiaoxue",
-   "name": "🎈小学教育",
-   "type": 3,
-   "api": "csp_Bili",
-   "jar": "https://mirror.ghproxy.com/https://raw.githubusercontent.com/fish2018/tvbox/master/jar/儿童大全.jar",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": "http://yydf.540734621.xyz/yydf/yydf/bd/yydf/哔哩哔哩小学.json"
-  },
-  {
-   "key": "ertong_chuzhong",
-   "name": "🎈初中教育",
-   "type": 3,
-   "api": "csp_Bili",
-   "jar": "https://mirror.ghproxy.com/https://raw.githubusercontent.com/fish2018/tvbox/master/jar/儿童大全.jar",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": "http://yydf.540734621.xyz/yydf/yydf/bd/yydf/哔哩哔哩初中.json"
-  },
-  {
-   "key": "ertong_gaozhong",
-   "name": "🎈高中教育",
-   "type": 3,
-   "api": "csp_Bili",
-   "jar": "https://mirror.ghproxy.com/https://raw.githubusercontent.com/fish2018/tvbox/master/jar/儿童大全.jar",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": "http://yydf.540734621.xyz/yydf/yydf/bd/yydf/哔哩哔哩高中.json"
-  },
-  {
-   "key": "ertong_dongwu",
-   "name": "🎈动物世界",
-   "type": 3,
-   "api": "csp_Bili",
-   "jar": "https://mirror.ghproxy.com/https://raw.githubusercontent.com/fish2018/tvbox/master/jar/儿童大全.jar",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": "http://yydf.540734621.xyz/yydf/yydf/bd/yydf/吾爱动物世界.json"
+   "filterable": 1
   }
  ],
  "lives": [
