@@ -1,7 +1,7 @@
 {
- "spider": "https://gitee.com/zengjing0620/tvbox/raw/ys/xs.jar",
+ "spider": "https://fastly.jsdelivr.net/gh/vincent802014/tvbox@main/spider/xs.jar;md5;c91724d6d41c95002a402f820a4e87ab",
  "wallpaper": "https://api.likepoems.com/img/bing",
- "warningText": "实测版｜站点29｜解析6｜直播2｜2026-12-09",
+ "warningText": "实测版｜站点29｜解析6｜直播2｜自托管",
  "sites": [
   {
    "key": "豆瓣推荐",
@@ -24,7 +24,7 @@
     "sites": "",
     "filters": "https://file.icve.com.cn/file_doc/822/528/CD984013F5776F759DFC815995F87BFB.aowu"
    },
-   "jar": "https://gitee.com/zengjing0620/tvbox/raw/jar/aowu.png"
+   "jar": "https://fastly.jsdelivr.net/gh/vincent802014/tvbox@main/spider/aowu.jar;md5;3e4d620625267af60d6c19f03c953a74"
   },
   {
    "key": "dyttzyw",
@@ -68,7 +68,7 @@
    "key": "麦田",
    "name": "麦田┃一伊影视",
    "type": 3,
-   "jar": "https://zt-biz-oss.adnonstop.cn/report/20260618/16/020260618164701_5033_4624434160.jpg;md5;77890fde5c49caf33c5c0a0beaf524a3",
+   "jar": "https://fastly.jsdelivr.net/gh/vincent802014/tvbox@main/spider/maitian.jar;md5;77890fde5c49caf33c5c0a0beaf524a3",
    "api": "csp_AppV6",
    "ext": "http://172.247.227.203:25321/mtys.php"
   },
@@ -176,7 +176,7 @@
    "name": "奇艺┃一伊影视",
    "type": 3,
    "api": "csp_IQIYI",
-   "jar": "https://jihulab.com/z-blog/xh2/raw/main/lib/HeChengChaXiu.jar",
+   "jar": "https://fastly.jsdelivr.net/gh/vincent802014/tvbox@main/spider/hccx.jar;md5;f2b67a99a11a53ad6cb09dff695c4580",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
@@ -187,7 +187,7 @@
    "name": "腾讯┃一伊影视",
    "type": 3,
    "api": "csp_QQ",
-   "jar": "https://jihulab.com/z-blog/xh2/raw/main/lib/HeChengChaXiu.jar",
+   "jar": "https://fastly.jsdelivr.net/gh/vincent802014/tvbox@main/spider/hccx.jar;md5;f2b67a99a11a53ad6cb09dff695c4580",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
@@ -198,7 +198,7 @@
    "name": "芒果┃一伊影视",
    "type": 3,
    "api": "csp_MGTV",
-   "jar": "https://jihulab.com/z-blog/xh2/raw/main/lib/HeChengChaXiu.jar",
+   "jar": "https://fastly.jsdelivr.net/gh/vincent802014/tvbox@main/spider/hccx.jar;md5;f2b67a99a11a53ad6cb09dff695c4580",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
@@ -209,7 +209,7 @@
    "name": "优酷┃一伊影视",
    "type": 3,
    "api": "csp_YOUKU",
-   "jar": "https://jihulab.com/z-blog/xh2/raw/main/lib/HeChengChaXiu.jar",
+   "jar": "https://fastly.jsdelivr.net/gh/vincent802014/tvbox@main/spider/hccx.jar;md5;f2b67a99a11a53ad6cb09dff695c4580",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
